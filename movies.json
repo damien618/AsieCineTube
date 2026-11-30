@@ -2,13 +2,13 @@
   "status": "ok",
   "source": "github_pages_static",
   "sort": "publishDate_desc",
-  "total": 658,
+  "total": 661,
   "countryCounts": {
-    "kr": 252,
+    "kr": 254,
     "jp": 284,
-    "cn": 122
+    "cn": 123
   },
-  "updatedAt": "2026-11-29T03:03:48.994244+00:00",
+  "updatedAt": "2026-11-30T03:04:52.644518+00:00",
   "movies": [
     {
       "videoId": "nbwkPo1m-aU",
@@ -32,7 +32,7 @@
       "publishDate": "2026-11-29",
       "publishedTimestamp": 1795910400,
       "publishedFormatted": "29 nov. 2026",
-      "publishedRelative": "aujourd'hui",
+      "publishedRelative": "hier",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -68,7 +68,7 @@
       "publishDate": "2026-11-24",
       "publishedTimestamp": 1795478400,
       "publishedFormatted": "24 nov. 2026",
-      "publishedRelative": "il y a 5 jours",
+      "publishedRelative": "il y a 6 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -212,7 +212,7 @@
       "publishDate": "2026-11-16",
       "publishedTimestamp": 1794787200,
       "publishedFormatted": "16 nov. 2026",
-      "publishedRelative": "il y a 1 sem.",
+      "publishedRelative": "il y a 2 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -428,7 +428,7 @@
       "publishDate": "2026-11-09",
       "publishedTimestamp": 1794182400,
       "publishedFormatted": "9 nov. 2026",
-      "publishedRelative": "il y a 2 sem.",
+      "publishedRelative": "il y a 3 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • KOFA (Trad. Auto YT)",
       "availableLanguages": [
@@ -464,7 +464,7 @@
       "publishDate": "2026-11-09",
       "publishedTimestamp": 1794182400,
       "publishedFormatted": "9 nov. 2026",
-      "publishedRelative": "il y a 2 sem.",
+      "publishedRelative": "il y a 3 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
       "availableLanguages": [
@@ -752,7 +752,7 @@
       "publishDate": "2026-11-02",
       "publishedTimestamp": 1793577600,
       "publishedFormatted": "2 nov. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -837,6 +837,42 @@
       "description": "Today Verity, @BitsofLit, and I discuss a movie that focuses on a four horror stories.  Kobayashi  tells the story of a man who leaves ...",
       "youtubeUrl": "https://www.youtube.com/watch?v=3JbV6GSmZw8",
       "embedUrl": "https://www.youtube.com/embed/3JbV6GSmZw8?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "piTDYsi07BU",
+      "title": "「Lobe de l'oreille」 L'Intégrale | EP.01–23 Série Complète | Drame BL généré par IA",
+      "koreanTitle": "",
+      "country": "kr",
+      "countryLabel": "🇰🇷 Corée",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "녹턴 (Nocturne)",
+      "channelUrl": "https://www.youtube.com/@Nocturne_BL",
+      "channelAvatar": "https://yt3.ggpht.com/4yr9PESg2dNtmWVRAyc5IapxQlcTfnSLxT-_q2ucNXZ6abIzCGThxuGMXBxbLTNl_MjZKvD7eYc=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/piTDYsi07BU/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/piTDYsi07BU/maxresdefault.jpg",
+      "durationSeconds": 23417,
+      "durationFormatted": "6:30:17",
+      "viewCount": 759229,
+      "viewCountFormatted": "759 k vues",
+      "publishDate": "2026-10-31",
+      "publishedTimestamp": 1793404800,
+      "publishedFormatted": "31 oct. 2026",
+      "publishedRelative": "il y a 1 mois",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "drama",
+      "isAuteur": false,
+      "auteurLabel": null,
+      "description": "Il est entré dans l'entreprise pour se venger, mais c'est là qu'est né un amour inattendu\n\nRegardez 「Lobe de l'oreille」 du ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=piTDYsi07BU",
+      "embedUrl": "https://www.youtube.com/embed/piTDYsi07BU?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "oS8cvtIsQec",
@@ -1721,7 +1757,7 @@
       "publishDate": "2026-10-01",
       "publishedTimestamp": 1790812800,
       "publishedFormatted": "1 oct. 2026",
-      "publishedRelative": "il y a 1 mois",
+      "publishedRelative": "il y a 2 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -3010,7 +3046,7 @@
       "publishDate": "2026-07-03",
       "publishedTimestamp": 1783036800,
       "publishedFormatted": "3 juil. 2026",
-      "publishedRelative": "il y a 4 mois",
+      "publishedRelative": "il y a 5 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -3440,7 +3476,7 @@
       "publishDate": "2026-06-03",
       "publishedTimestamp": 1780444800,
       "publishedFormatted": "3 juin 2026",
-      "publishedRelative": "il y a 5 mois",
+      "publishedRelative": "il y a 6 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -3476,7 +3512,7 @@
       "publishDate": "2026-06-03",
       "publishedTimestamp": 1780444800,
       "publishedFormatted": "3 juin 2026",
-      "publishedRelative": "il y a 5 mois",
+      "publishedRelative": "il y a 6 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
       "availableLanguages": [
@@ -4968,7 +5004,7 @@
       "publishDate": "2026-04-04",
       "publishedTimestamp": 1775260800,
       "publishedFormatted": "4 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5004,7 +5040,7 @@
       "publishDate": "2026-04-04",
       "publishedTimestamp": 1775260800,
       "publishedFormatted": "4 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5040,7 +5076,7 @@
       "publishDate": "2026-04-04",
       "publishedTimestamp": 1775260800,
       "publishedFormatted": "4 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5076,7 +5112,7 @@
       "publishDate": "2026-04-04",
       "publishedTimestamp": 1775260800,
       "publishedFormatted": "4 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
       "availableLanguages": [
@@ -6574,7 +6610,7 @@
       "publishDate": "2025-12-05",
       "publishedTimestamp": 1764892800,
       "publishedFormatted": "5 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -6609,7 +6645,7 @@
       "publishDate": "2025-12-05",
       "publishedTimestamp": 1764892800,
       "publishedFormatted": "5 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -6645,7 +6681,7 @@
       "publishDate": "2025-12-05",
       "publishedTimestamp": 1764892800,
       "publishedFormatted": "5 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -6681,7 +6717,7 @@
       "publishDate": "2025-12-05",
       "publishedTimestamp": 1764892800,
       "publishedFormatted": "5 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -6717,7 +6753,7 @@
       "publishDate": "2025-12-05",
       "publishedTimestamp": 1764892800,
       "publishedFormatted": "5 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -6753,7 +6789,7 @@
       "publishDate": "2025-12-05",
       "publishedTimestamp": 1764892800,
       "publishedFormatted": "5 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
       "availableLanguages": [
@@ -10098,6 +10134,42 @@
       "description": "영화의 자세한 정보를 보려면 아래의 웹주소를 방문하세요.\nFor detailed information on this film, visit :\n(한국어) https://www.kmdb.or.kr/db/kor/detail/movie/K/04678\n(English) https://www.kmdb.or.kr/eng/db/kor/detail/movie/K/04678\n\n감독(Director) : 박광수(Park Heonsu)\n출연 : \n안성기 , 문성근 , 심혜진 , 안소영 , 이용이 \n줄거리 :   문재구는 자신을 고향인 섬에 묻어달라는 아버지 문덕배의 유언에 따라 꽃상여를 싣고 섬으로 향한다. 섬에 가까와지자 섬사람들의 맹렬한 반대가 시작되고, 혼자 섬에 도착한 재구의 친구 김철은 네여인에 대한 추억과 그해 여름날의 한 사건을 떠올린다. 한국전쟁이 일어나던 해, 딸을 잃고 정신나간 넙도댁, 타고난 색기를 지닌 벌떡녀, 죽은 엄마의 영혼을 만나게 해준 업순네, 그리고 마을 아낙들이 억지로 시",
       "youtubeUrl": "https://www.youtube.com/watch?v=Y6D136RHiVc",
       "embedUrl": "https://www.youtube.com/embed/Y6D136RHiVc?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "ZkWpDqcgjAc",
+      "title": "Un chasseur hautement qualifié utilise des fléchettes en bambou à pointe empoisonnée pour anéantir l",
+      "koreanTitle": "",
+      "country": "cn",
+      "countryLabel": "🇨🇳 Chine",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "铁血影视城",
+      "channelUrl": "https://www.youtube.com/@action_movie_capital",
+      "channelAvatar": "https://yt3.ggpht.com/oNHWS0E-3eBbuBRctFgW_e3CaHLmaawFiX0pSVl1tdE6BeNXnRAgAlnuxI-lAeOanAqrH2eHoIU=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/ZkWpDqcgjAc/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/ZkWpDqcgjAc/maxresdefault.jpg",
+      "durationSeconds": 6012,
+      "durationFormatted": "1:40:12",
+      "viewCount": 10186841,
+      "viewCountFormatted": "10,2 M de vues",
+      "publishDate": "2024-11-30",
+      "publishedTimestamp": 1732924800,
+      "publishedFormatted": "30 nov. 2024",
+      "publishedRelative": "il y a 2 ans",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "drama",
+      "isAuteur": false,
+      "auteurLabel": null,
+      "description": "Film complet disponible sur YouTube avec sous-titres accessibles en français.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZkWpDqcgjAc",
+      "embedUrl": "https://www.youtube.com/embed/ZkWpDqcgjAc?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "Cl_zj5J0bpA",
@@ -16967,6 +17039,42 @@
       "description": "본 저작물은 저작권법 제50조에 의거하여 이용 승인을 얻은 저작물임(법정허락-2021.4.30)\n\n영화의 자세한 정보를 보려면 아래의 웹주소를 방문하세요.\nFor detailed information on this film, visit :\n(한국어) https://www.kmdb.or.kr/db/kor/detail/movie/K/01047\n(English) https://www.kmdb.or.kr/eng/db/kor/detail/movie/K/01047\n\n영화글 : https://www.kmdb.or.kr/story/10/1141\n\n감독(Director): 이만희(Lee Man-hee) \n출연(Cast): 문정숙(Moon Jung-suk), 장동휘(Jang Dong-hee), 이대엽(Lee Dae-yub), 김운하(Kim Wun-Ha), 채랑(Chae Rang)\n\n(줄거리)  ‘검은 머리’라 불리는 회장(장동휘)의 갱단이 돈을 받아내기 위해 밀수업자 일당과 접촉한다. 한편 부인 연실",
       "youtubeUrl": "https://www.youtube.com/watch?v=ukToRODESnM",
       "embedUrl": "https://www.youtube.com/embed/ukToRODESnM?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "HpaQoofMatQ",
+      "title": "The Host (Dead Meat Podcast #113)",
+      "koreanTitle": "",
+      "country": "kr",
+      "countryLabel": "🇰🇷 Corée",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "Dead Meat",
+      "channelUrl": "https://www.youtube.com/@DeadMeat",
+      "channelAvatar": "https://yt3.ggpht.com/35KqhH0eVD2YY7Fks8UulsRjCxZcSKVNZkO3cWrupU3xvNmR5TAZUqnFjsLZFEw_9KfLczhl=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": true,
+      "thumbnail": "https://i.ytimg.com/vi/HpaQoofMatQ/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/HpaQoofMatQ/maxresdefault.jpg",
+      "durationSeconds": 4059,
+      "durationFormatted": "1:07:39",
+      "viewCount": 148499,
+      "viewCountFormatted": "148 k vues",
+      "publishDate": "2020-12-01",
+      "publishedTimestamp": 1606780800,
+      "publishedFormatted": "1 déc. 2020",
+      "publishedRelative": "il y a 6 ans",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "auteur",
+      "isAuteur": true,
+      "auteurLabel": "🎬 Cinéma d'Auteur",
+      "description": "James and Chelsea talk  Bong Joon - Ho's  2006 monster masterpiece The Host & explore Korea's relationship with the United ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HpaQoofMatQ",
+      "embedUrl": "https://www.youtube.com/embed/HpaQoofMatQ?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "Pewfjh5G4Ys",
