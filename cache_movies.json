@@ -13154,7 +13154,7 @@
     "publishDate": "2025-12-03",
     "publishedTimestamp": 1764720000,
     "publishedFormatted": "3 déc. 2025",
-    "publishedRelative": "il y a 12 mois",
+    "publishedRelative": "il y a 1 an",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -13226,7 +13226,7 @@
     "publishDate": "2025-12-03",
     "publishedTimestamp": 1764720000,
     "publishedFormatted": "3 déc. 2025",
-    "publishedRelative": "il y a 12 mois",
+    "publishedRelative": "il y a 1 an",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -18953,7 +18953,7 @@
     "publishDate": "2026-03-08",
     "publishedTimestamp": 1772928000,
     "publishedFormatted": "8 mars 2026",
-    "publishedRelative": "il y a 8 mois",
+    "publishedRelative": "il y a 9 mois",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -19313,7 +19313,7 @@
     "publishDate": "2026-11-05",
     "publishedTimestamp": 1793836800,
     "publishedFormatted": "5 nov. 2026",
-    "publishedRelative": "il y a 3 sem.",
+    "publishedRelative": "il y a 4 sem.",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -20825,7 +20825,7 @@
     "publishDate": "2026-11-03",
     "publishedTimestamp": 1793664000,
     "publishedFormatted": "3 nov. 2026",
-    "publishedRelative": "il y a 4 sem.",
+    "publishedRelative": "il y a 1 mois",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
     "availableLanguages": [
@@ -21581,7 +21581,7 @@
     "publishDate": "2026-11-05",
     "publishedTimestamp": 1793836800,
     "publishedFormatted": "5 nov. 2026",
-    "publishedRelative": "il y a 3 sem.",
+    "publishedRelative": "il y a 4 sem.",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -21617,7 +21617,7 @@
     "publishDate": "2026-11-03",
     "publishedTimestamp": 1793664000,
     "publishedFormatted": "3 nov. 2026",
-    "publishedRelative": "il y a 4 sem.",
+    "publishedRelative": "il y a 1 mois",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
     "availableLanguages": [
@@ -21941,7 +21941,7 @@
     "publishDate": "2026-11-12",
     "publishedTimestamp": 1794441600,
     "publishedFormatted": "12 nov. 2026",
-    "publishedRelative": "il y a 2 sem.",
+    "publishedRelative": "il y a 3 sem.",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -23453,7 +23453,7 @@
     "publishDate": "2026-11-19",
     "publishedTimestamp": 1795046400,
     "publishedFormatted": "19 nov. 2026",
-    "publishedRelative": "il y a 1 sem.",
+    "publishedRelative": "il y a 2 sem.",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -23489,7 +23489,7 @@
     "publishDate": "2026-11-29",
     "publishedTimestamp": 1795910400,
     "publishedFormatted": "29 nov. 2026",
-    "publishedRelative": "il y a 3 jours",
+    "publishedRelative": "il y a 4 jours",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -23885,7 +23885,7 @@
     "publishDate": "2026-11-26",
     "publishedTimestamp": 1795651200,
     "publishedFormatted": "26 nov. 2026",
-    "publishedRelative": "il y a 6 jours",
+    "publishedRelative": "il y a 1 sem.",
     "subtitleType": "auto_fr",
     "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
     "availableLanguages": [
@@ -24006,5 +24006,41 @@
     "description": "Subscribe to the Festival de Cannes channel: http://bit.ly/FestivaldeCannes-YouTube\nOur official website: http://www.festival ...",
     "youtubeUrl": "https://www.youtube.com/watch?v=fxqyQ2lmbHw",
     "embedUrl": "https://www.youtube.com/embed/fxqyQ2lmbHw?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+  },
+  "5ytrC2arY-Y": {
+    "videoId": "5ytrC2arY-Y",
+    "title": "Ghost Of Tsushima | Kurosawa Style Cinematic Film",
+    "koreanTitle": "",
+    "country": "jp",
+    "countryLabel": "🇯🇵 Japon",
+    "isPaid": false,
+    "paidProvider": "",
+    "paidLabel": "",
+    "channelName": "Ghiles B.",
+    "channelUrl": "https://www.youtube.com/@ghilesb.9243",
+    "channelAvatar": "https://yt3.ggpht.com/ytc/AIdro_kGSjzZoQ2hG9pwab6N1nwSSFvuBlUaCEy1rQi435sldkg=s68-c-k-c0x00ffffff-no-rj",
+    "channelVerified": false,
+    "thumbnail": "https://i.ytimg.com/vi/5ytrC2arY-Y/hqdefault.jpg",
+    "thumbnailMax": "https://i.ytimg.com/vi/5ytrC2arY-Y/maxresdefault.jpg",
+    "durationSeconds": 2553,
+    "durationFormatted": "42:33",
+    "viewCount": 49,
+    "viewCountFormatted": "49 vues",
+    "publishDate": "2020-12-04",
+    "publishedTimestamp": 1607040000,
+    "publishedFormatted": "4 déc. 2020",
+    "publishedRelative": "il y a 6 ans",
+    "subtitleType": "auto_fr",
+    "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
+    "availableLanguages": [
+      "en",
+      "fr (auto)"
+    ],
+    "category": "horror",
+    "isAuteur": true,
+    "auteurLabel": "🎬 Akira Kurosawa",
+    "description": "Ghost Of Tsushima |  Kurosawa  Style Cinematic Film Ghost of Tsushima is an action-adventure game developed by Sucker Punch ...",
+    "youtubeUrl": "https://www.youtube.com/watch?v=5ytrC2arY-Y",
+    "embedUrl": "https://www.youtube.com/embed/5ytrC2arY-Y?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
   }
 }

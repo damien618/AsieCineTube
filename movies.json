@@ -2,13 +2,13 @@
   "status": "ok",
   "source": "github_pages_static",
   "sort": "publishDate_desc",
-  "total": 668,
+  "total": 669,
   "countryCounts": {
     "kr": 255,
-    "jp": 288,
+    "jp": 289,
     "cn": 125
   },
-  "updatedAt": "2026-12-02T03:05:30.170368+00:00",
+  "updatedAt": "2026-12-03T03:05:50.478571+00:00",
   "movies": [
     {
       "videoId": "nbwkPo1m-aU",
@@ -32,7 +32,7 @@
       "publishDate": "2026-11-29",
       "publishedTimestamp": 1795910400,
       "publishedFormatted": "29 nov. 2026",
-      "publishedRelative": "il y a 3 jours",
+      "publishedRelative": "il y a 4 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -68,7 +68,7 @@
       "publishDate": "2026-11-26",
       "publishedTimestamp": 1795651200,
       "publishedFormatted": "26 nov. 2026",
-      "publishedRelative": "il y a 6 jours",
+      "publishedRelative": "il y a 1 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -176,7 +176,7 @@
       "publishDate": "2026-11-19",
       "publishedTimestamp": 1795046400,
       "publishedFormatted": "19 nov. 2026",
-      "publishedRelative": "il y a 1 sem.",
+      "publishedRelative": "il y a 2 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -428,7 +428,7 @@
       "publishDate": "2026-11-12",
       "publishedTimestamp": 1794441600,
       "publishedFormatted": "12 nov. 2026",
-      "publishedRelative": "il y a 2 sem.",
+      "publishedRelative": "il y a 3 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -716,7 +716,7 @@
       "publishDate": "2026-11-05",
       "publishedTimestamp": 1793836800,
       "publishedFormatted": "5 nov. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -752,7 +752,7 @@
       "publishDate": "2026-11-05",
       "publishedTimestamp": 1793836800,
       "publishedFormatted": "5 nov. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -788,7 +788,7 @@
       "publishDate": "2026-11-03",
       "publishedTimestamp": 1793664000,
       "publishedFormatted": "3 nov. 2026",
-      "publishedRelative": "il y a 4 sem.",
+      "publishedRelative": "il y a 1 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
       "availableLanguages": [
@@ -824,7 +824,7 @@
       "publishDate": "2026-11-03",
       "publishedTimestamp": 1793664000,
       "publishedFormatted": "3 nov. 2026",
-      "publishedRelative": "il y a 4 sem.",
+      "publishedRelative": "il y a 1 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -5650,7 +5650,7 @@
       "publishDate": "2026-03-08",
       "publishedTimestamp": 1772928000,
       "publishedFormatted": "8 mars 2026",
-      "publishedRelative": "il y a 8 mois",
+      "publishedRelative": "il y a 9 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -7005,7 +7005,7 @@
       "publishDate": "2025-12-03",
       "publishedTimestamp": 1764720000,
       "publishedFormatted": "3 déc. 2025",
-      "publishedRelative": "il y a 12 mois",
+      "publishedRelative": "il y a 1 an",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -7041,7 +7041,7 @@
       "publishDate": "2025-12-03",
       "publishedTimestamp": 1764720000,
       "publishedFormatted": "3 déc. 2025",
-      "publishedRelative": "il y a 12 mois",
+      "publishedRelative": "il y a 1 an",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -17291,6 +17291,42 @@
       "description": "본 저작물은 저작권법 제50조에 의거하여 이용 승인을 얻은 저작물임(법정허락-2021.4.30)\n\n영화의 자세한 정보를 보려면 아래의 웹주소를 방문하세요.\nFor detailed information on this film, visit :\n(한국어) https://www.kmdb.or.kr/db/kor/detail/movie/K/01047\n(English) https://www.kmdb.or.kr/eng/db/kor/detail/movie/K/01047\n\n영화글 : https://www.kmdb.or.kr/story/10/1141\n\n감독(Director): 이만희(Lee Man-hee) \n출연(Cast): 문정숙(Moon Jung-suk), 장동휘(Jang Dong-hee), 이대엽(Lee Dae-yub), 김운하(Kim Wun-Ha), 채랑(Chae Rang)\n\n(줄거리)  ‘검은 머리’라 불리는 회장(장동휘)의 갱단이 돈을 받아내기 위해 밀수업자 일당과 접촉한다. 한편 부인 연실",
       "youtubeUrl": "https://www.youtube.com/watch?v=ukToRODESnM",
       "embedUrl": "https://www.youtube.com/embed/ukToRODESnM?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "5ytrC2arY-Y",
+      "title": "Ghost Of Tsushima | Kurosawa Style Cinematic Film",
+      "koreanTitle": "",
+      "country": "jp",
+      "countryLabel": "🇯🇵 Japon",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "Ghiles B.",
+      "channelUrl": "https://www.youtube.com/@ghilesb.9243",
+      "channelAvatar": "https://yt3.ggpht.com/ytc/AIdro_kGSjzZoQ2hG9pwab6N1nwSSFvuBlUaCEy1rQi435sldkg=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/5ytrC2arY-Y/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/5ytrC2arY-Y/maxresdefault.jpg",
+      "durationSeconds": 2553,
+      "durationFormatted": "42:33",
+      "viewCount": 49,
+      "viewCountFormatted": "49 vues",
+      "publishDate": "2020-12-04",
+      "publishedTimestamp": 1607040000,
+      "publishedFormatted": "4 déc. 2020",
+      "publishedRelative": "il y a 6 ans",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "horror",
+      "isAuteur": true,
+      "auteurLabel": "🎬 Akira Kurosawa",
+      "description": "Ghost Of Tsushima |  Kurosawa  Style Cinematic Film Ghost of Tsushima is an action-adventure game developed by Sucker Punch ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5ytrC2arY-Y",
+      "embedUrl": "https://www.youtube.com/embed/5ytrC2arY-Y?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "HpaQoofMatQ",
