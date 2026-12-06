@@ -2,13 +2,13 @@
   "status": "ok",
   "source": "github_pages_static",
   "sort": "publishDate_desc",
-  "total": 679,
+  "total": 681,
   "countryCounts": {
     "kr": 258,
-    "jp": 293,
-    "cn": 128
+    "jp": 294,
+    "cn": 129
   },
-  "updatedAt": "2026-12-05T03:03:39.459109+00:00",
+  "updatedAt": "2026-12-06T03:04:06.306529+00:00",
   "movies": [
     {
       "videoId": "hpQdcaqZ0LY",
@@ -32,7 +32,7 @@
       "publishDate": "2026-12-03",
       "publishedTimestamp": 1796256000,
       "publishedFormatted": "3 déc. 2026",
-      "publishedRelative": "il y a 2 jours",
+      "publishedRelative": "il y a 3 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -68,7 +68,7 @@
       "publishDate": "2026-12-03",
       "publishedTimestamp": 1796256000,
       "publishedFormatted": "3 déc. 2026",
-      "publishedRelative": "il y a 2 jours",
+      "publishedRelative": "il y a 3 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • KOFA (Trad. Auto YT)",
       "availableLanguages": [
@@ -104,7 +104,7 @@
       "publishDate": "2026-11-29",
       "publishedTimestamp": 1795910400,
       "publishedFormatted": "29 nov. 2026",
-      "publishedRelative": "il y a 6 jours",
+      "publishedRelative": "il y a 1 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -212,7 +212,7 @@
       "publishDate": "2026-11-22",
       "publishedTimestamp": 1795305600,
       "publishedFormatted": "22 nov. 2026",
-      "publishedRelative": "il y a 1 sem.",
+      "publishedRelative": "il y a 2 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -443,6 +443,42 @@
       "embedUrl": "https://www.youtube.com/embed/oD8aLeYIJpg?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
+      "videoId": "XU5kYv_ZyK4",
+      "title": "【2026院線電影】💥三大影帝聯手影后，一場驚心動魄的諜戰風暴，步步驚心，誰也逃不過！ #電影 #懸疑 #獲獎影片",
+      "koreanTitle": "",
+      "country": "cn",
+      "countryLabel": "🇨🇳 Chine",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "超酷影院",
+      "channelUrl": "https://www.youtube.com/@SuperCoolCinema",
+      "channelAvatar": "https://yt3.ggpht.com/ogX2SYh97juVaRFXt0bBDOw3nekMArhoB0yH4-M3_snrOpSY1oN691YW72STRwA0Qkuf6jxWCQ=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/XU5kYv_ZyK4/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/XU5kYv_ZyK4/maxresdefault.jpg",
+      "durationSeconds": 5857,
+      "durationFormatted": "1:37:37",
+      "viewCount": 485848,
+      "viewCountFormatted": "485 k vues",
+      "publishDate": "2026-11-15",
+      "publishedTimestamp": 1794700800,
+      "publishedFormatted": "15 nov. 2026",
+      "publishedRelative": "il y a 3 sem.",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "auteur",
+      "isAuteur": true,
+      "auteurLabel": "🎬 Cinéma d'Auteur",
+      "description": "正版授權  歡迎訂閱超酷影院，經典好劇永流傳！ 【铁齿铜牙纪晓岚1-3部】铁三角斗智斗 ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XU5kYv_ZyK4",
+      "embedUrl": "https://www.youtube.com/embed/XU5kYv_ZyK4?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
       "videoId": "OugKrW13joY",
       "title": "The Justice (2021) - Épisode 12 (VOSTFR)",
       "koreanTitle": "",
@@ -464,7 +500,7 @@
       "publishDate": "2026-11-15",
       "publishedTimestamp": 1794700800,
       "publishedFormatted": "15 nov. 2026",
-      "publishedRelative": "il y a 2 sem.",
+      "publishedRelative": "il y a 3 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -824,7 +860,7 @@
       "publishDate": "2026-11-08",
       "publishedTimestamp": 1794096000,
       "publishedFormatted": "8 nov. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -860,7 +896,7 @@
       "publishDate": "2026-11-06",
       "publishedTimestamp": 1793923200,
       "publishedFormatted": "6 nov. 2026",
-      "publishedRelative": "il y a 4 sem.",
+      "publishedRelative": "il y a 1 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -896,7 +932,7 @@
       "publishDate": "2026-11-06",
       "publishedTimestamp": 1793923200,
       "publishedFormatted": "6 nov. 2026",
-      "publishedRelative": "il y a 4 sem.",
+      "publishedRelative": "il y a 1 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -3385,6 +3421,42 @@
       "embedUrl": "https://www.youtube.com/embed/AxraJIX5PQI?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
+      "videoId": "CyTeIuOCGIA",
+      "title": "Flores de equinoccio (Higanbana, 1958; Yasujirō Ozu)",
+      "koreanTitle": "",
+      "country": "jp",
+      "countryLabel": "🇯🇵 Japon",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "Juanes, el pequeño Rimbaud",
+      "channelUrl": "https://www.youtube.com/@JuanKPoeta",
+      "channelAvatar": "https://yt3.ggpht.com/3-1EZW4kjJCkM5ybr8RulgByz6DX6l9WDh6wDhmGG3RfHy86YeCfQqYh9rMJaLPiA4eNpGgnfmg=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/CyTeIuOCGIA/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/CyTeIuOCGIA/maxresdefault.jpg",
+      "durationSeconds": 7083,
+      "durationFormatted": "1:58:03",
+      "viewCount": 407,
+      "viewCountFormatted": "407 vues",
+      "publishDate": "2026-07-09",
+      "publishedTimestamp": 1783555200,
+      "publishedFormatted": "9 juil. 2026",
+      "publishedRelative": "il y a 5 mois",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "auteur",
+      "isAuteur": true,
+      "auteurLabel": "🎬 Yasujirō Ozu",
+      "description": "A un hombre de negocios sus amigos le piden constantemente consejos sobre el matrimonio, la vida conyugal y la vida familiar.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CyTeIuOCGIA",
+      "embedUrl": "https://www.youtube.com/embed/CyTeIuOCGIA?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
       "videoId": "0KQjBW3ktsM",
       "title": "Violent Cop (1989) その男、凶暴につき | Full Japanese Crime Thriller | English Subtitles | Yakuza Film",
       "koreanTitle": "",
@@ -5293,7 +5365,7 @@
       "publishDate": "2026-04-10",
       "publishedTimestamp": 1775779200,
       "publishedFormatted": "10 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5328,7 +5400,7 @@
       "publishDate": "2026-04-10",
       "publishedTimestamp": 1775779200,
       "publishedFormatted": "10 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5364,7 +5436,7 @@
       "publishDate": "2026-04-10",
       "publishedTimestamp": 1775779200,
       "publishedFormatted": "10 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -5830,7 +5902,7 @@
       "publishDate": "2026-03-11",
       "publishedTimestamp": 1773187200,
       "publishedFormatted": "11 mars 2026",
-      "publishedRelative": "il y a 8 mois",
+      "publishedRelative": "il y a 9 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -6970,7 +7042,7 @@
       "publishDate": "2025-12-06",
       "publishedTimestamp": 1764979200,
       "publishedFormatted": "6 déc. 2025",
-      "publishedRelative": "il y a 12 mois",
+      "publishedRelative": "il y a 1 an",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
