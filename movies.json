@@ -2,13 +2,13 @@
   "status": "ok",
   "source": "github_pages_static",
   "sort": "publishDate_desc",
-  "total": 751,
+  "total": 753,
   "countryCounts": {
-    "kr": 270,
+    "kr": 272,
     "jp": 335,
     "cn": 146
   },
-  "updatedAt": "2026-12-20T03:03:29.529493+00:00",
+  "updatedAt": "2026-12-21T03:04:31.516689+00:00",
   "movies": [
     {
       "videoId": "DMhDlu6DK78",
@@ -32,7 +32,7 @@
       "publishDate": "2026-12-20",
       "publishedTimestamp": 1797724800,
       "publishedFormatted": "20 déc. 2026",
-      "publishedRelative": "aujourd'hui",
+      "publishedRelative": "hier",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -68,7 +68,7 @@
       "publishDate": "2026-12-20",
       "publishedTimestamp": 1797724800,
       "publishedFormatted": "20 déc. 2026",
-      "publishedRelative": "aujourd'hui",
+      "publishedRelative": "hier",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -104,7 +104,7 @@
       "publishDate": "2026-12-19",
       "publishedTimestamp": 1797638400,
       "publishedFormatted": "19 déc. 2026",
-      "publishedRelative": "hier",
+      "publishedRelative": "il y a 2 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
       "availableLanguages": [
@@ -117,6 +117,42 @@
       "description": "CHAKHO : LES CHASSEURS DE TIGRES — FILM INTÉGRAL | 4K\n\nUn compagnon mort dans la montagne t’appelle par ton nom. Même s’il te ...",
       "youtubeUrl": "https://www.youtube.com/watch?v=i6cpX17Pi6M",
       "embedUrl": "https://www.youtube.com/embed/i6cpX17Pi6M?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "ez4mPTCUY94",
+      "title": "[VOSTFR] ✍️ Écrire des paroles｜Si l'amour est une « habitude », ta chanson de rupture change",
+      "koreanTitle": "",
+      "country": "kr",
+      "countryLabel": "🇰🇷 Corée",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "작사가 Collin",
+      "channelUrl": "https://www.youtube.com/channel/UCEivD0TXW90x6evE-QLgA6w",
+      "channelAvatar": "https://yt3.ggpht.com/Q5dcTnzxP24UMg7ZEgouOtWZSJ14l5tMbYBBmUvAa91b4oqAw9gU4XG9p8KnKHza31koP9p6dg=s88-c-k-c0x00ffffff-no-rj",
+      "channelVerified": true,
+      "thumbnail": "https://i.ytimg.com/vi/ez4mPTCUY94/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/ez4mPTCUY94/maxresdefault.jpg",
+      "durationSeconds": 3397,
+      "durationFormatted": "56:37",
+      "viewCount": 22,
+      "viewCountFormatted": "22 vues",
+      "publishDate": "2026-12-19",
+      "publishedTimestamp": 1797638400,
+      "publishedFormatted": "19 déc. 2026",
+      "publishedRelative": "il y a 2 jours",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "drama",
+      "isAuteur": false,
+      "auteurLabel": null,
+      "description": "🌐 Sous-titres français disponibles · Audio en coréen\n\nSi l'on définit l'amour comme une « habitude », comment change une ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ez4mPTCUY94",
+      "embedUrl": "https://www.youtube.com/embed/ez4mPTCUY94?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "P5mb5iZUD8A",
@@ -140,7 +176,7 @@
       "publishDate": "2026-12-16",
       "publishedTimestamp": 1797379200,
       "publishedFormatted": "16 déc. 2026",
-      "publishedRelative": "il y a 4 jours",
+      "publishedRelative": "il y a 5 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -176,7 +212,7 @@
       "publishDate": "2026-12-16",
       "publishedTimestamp": 1797379200,
       "publishedFormatted": "16 déc. 2026",
-      "publishedRelative": "il y a 4 jours",
+      "publishedRelative": "il y a 5 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -212,7 +248,7 @@
       "publishDate": "2026-12-14",
       "publishedTimestamp": 1797206400,
       "publishedFormatted": "14 déc. 2026",
-      "publishedRelative": "il y a 6 jours",
+      "publishedRelative": "il y a 1 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -225,6 +261,42 @@
       "description": "本视频内容为影视剧剪辑，剧情纯属虚构，包含动作表演场面。 更多熱劇歡迎訂閱| Subscribe now to watch more ...",
       "youtubeUrl": "https://www.youtube.com/watch?v=YNwQclZzTSg",
       "embedUrl": "https://www.youtube.com/embed/YNwQclZzTSg?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "JitfcxITIsw",
+      "title": "[ONE PIECE] De God Valley à Laugh Tale | L'Héritage de Gol D. Roger (VOSTFR)",
+      "koreanTitle": "",
+      "country": "kr",
+      "countryLabel": "🇰🇷 Corée",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "TI 스튜디오",
+      "channelUrl": "https://www.youtube.com/@TIstudioENT",
+      "channelAvatar": "https://yt3.ggpht.com/DnWw9-Bcx_rJDC0VFTWY6cIBMBFJ0lNwoHyAWkM7S6CsY_9NeFjs1jWw1HWHjCS4KaqgLMFsaw=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/JitfcxITIsw/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/JitfcxITIsw/maxresdefault.jpg",
+      "durationSeconds": 2908,
+      "durationFormatted": "48:28",
+      "viewCount": 120042,
+      "viewCountFormatted": "120 k vues",
+      "publishDate": "2026-12-12",
+      "publishedTimestamp": 1797033600,
+      "publishedFormatted": "12 déc. 2026",
+      "publishedRelative": "il y a 1 sem.",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇰🇷 Corée • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "auteur",
+      "isAuteur": true,
+      "auteurLabel": "🎬 Cinéma d'Auteur",
+      "description": "L'Incident de God Valley a pris fin. L'ère de Rocks est révolue.\n\nAlors que le monde vacille entre l'équilibre et le chaos à l ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JitfcxITIsw",
+      "embedUrl": "https://www.youtube.com/embed/JitfcxITIsw?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "64XLv3iVb9c",
@@ -392,7 +464,7 @@
       "publishDate": "2026-12-07",
       "publishedTimestamp": 1796601600,
       "publishedFormatted": "7 déc. 2026",
-      "publishedRelative": "il y a 1 sem.",
+      "publishedRelative": "il y a 2 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -644,7 +716,7 @@
       "publishDate": "2026-11-30",
       "publishedTimestamp": 1795996800,
       "publishedFormatted": "30 nov. 2026",
-      "publishedRelative": "il y a 2 sem.",
+      "publishedRelative": "il y a 3 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • KOFA (Trad. Auto YT)",
       "availableLanguages": [
@@ -968,7 +1040,7 @@
       "publishDate": "2026-11-23",
       "publishedTimestamp": 1795392000,
       "publishedFormatted": "23 nov. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -1004,7 +1076,7 @@
       "publishDate": "2026-11-23",
       "publishedTimestamp": 1795392000,
       "publishedFormatted": "23 nov. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -1076,7 +1148,7 @@
       "publishDate": "2026-11-21",
       "publishedTimestamp": 1795219200,
       "publishedFormatted": "21 nov. 2026",
-      "publishedRelative": "il y a 4 sem.",
+      "publishedRelative": "il y a 1 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -2444,7 +2516,7 @@
       "publishDate": "2026-10-22",
       "publishedTimestamp": 1792627200,
       "publishedFormatted": "22 oct. 2026",
-      "publishedRelative": "il y a 1 mois",
+      "publishedRelative": "il y a 2 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -3303,7 +3375,7 @@
       "publishDate": "2026-09-22",
       "publishedTimestamp": 1790035200,
       "publishedFormatted": "22 sept. 2026",
-      "publishedRelative": "il y a 2 mois",
+      "publishedRelative": "il y a 3 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -3879,7 +3951,7 @@
       "publishDate": "2026-08-23",
       "publishedTimestamp": 1787443200,
       "publishedFormatted": "23 août 2026",
-      "publishedRelative": "il y a 3 mois",
+      "publishedRelative": "il y a 4 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -3915,7 +3987,7 @@
       "publishDate": "2026-08-23",
       "publishedTimestamp": 1787443200,
       "publishedFormatted": "23 août 2026",
-      "publishedRelative": "il y a 3 mois",
+      "publishedRelative": "il y a 4 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -4414,7 +4486,7 @@
       "publishDate": "2026-07-24",
       "publishedTimestamp": 1784851200,
       "publishedFormatted": "24 juil. 2026",
-      "publishedRelative": "il y a 4 mois",
+      "publishedRelative": "il y a 5 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -4738,7 +4810,7 @@
       "publishDate": "2026-06-24",
       "publishedTimestamp": 1782259200,
       "publishedFormatted": "24 juin 2026",
-      "publishedRelative": "il y a 5 mois",
+      "publishedRelative": "il y a 6 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -4774,7 +4846,7 @@
       "publishDate": "2026-06-24",
       "publishedTimestamp": 1782259200,
       "publishedFormatted": "24 juin 2026",
-      "publishedRelative": "il y a 5 mois",
+      "publishedRelative": "il y a 6 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5486,7 +5558,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5522,7 +5594,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -5558,7 +5630,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • KOFA (Trad. Auto YT)",
       "availableLanguages": [
@@ -5594,7 +5666,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5629,7 +5701,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5664,7 +5736,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5699,7 +5771,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5734,7 +5806,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5769,7 +5841,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5804,7 +5876,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇯🇵 Japon • Payant (Sooner)",
       "availableLanguages": [
@@ -5839,7 +5911,7 @@
       "publishDate": "2026-05-25",
       "publishedTimestamp": 1779667200,
       "publishedFormatted": "25 mai 2026",
-      "publishedRelative": "il y a 6 mois",
+      "publishedRelative": "il y a 7 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇨🇳 Chine • Payant (Sooner)",
       "availableLanguages": [
@@ -6304,7 +6376,7 @@
       "publishDate": "2026-04-25",
       "publishedTimestamp": 1777075200,
       "publishedFormatted": "25 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -6340,7 +6412,7 @@
       "publishDate": "2026-04-25",
       "publishedTimestamp": 1777075200,
       "publishedFormatted": "25 avr. 2026",
-      "publishedRelative": "il y a 7 mois",
+      "publishedRelative": "il y a 8 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -6912,7 +6984,7 @@
       "publishDate": "2026-03-26",
       "publishedTimestamp": 1774483200,
       "publishedFormatted": "26 mars 2026",
-      "publishedRelative": "il y a 8 mois",
+      "publishedRelative": "il y a 9 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -7518,7 +7590,7 @@
       "publishDate": "2026-01-25",
       "publishedTimestamp": 1769299200,
       "publishedFormatted": "25 janv. 2026",
-      "publishedRelative": "il y a 10 mois",
+      "publishedRelative": "il y a 11 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -7554,7 +7626,7 @@
       "publishDate": "2026-01-25",
       "publishedTimestamp": 1769299200,
       "publishedFormatted": "25 janv. 2026",
-      "publishedRelative": "il y a 10 mois",
+      "publishedRelative": "il y a 11 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -7590,7 +7662,7 @@
       "publishDate": "2026-01-25",
       "publishedTimestamp": 1769299200,
       "publishedFormatted": "25 janv. 2026",
-      "publishedRelative": "il y a 10 mois",
+      "publishedRelative": "il y a 11 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -8160,7 +8232,7 @@
       "publishDate": "2025-12-26",
       "publishedTimestamp": 1766707200,
       "publishedFormatted": "26 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -8196,7 +8268,7 @@
       "publishDate": "2025-12-26",
       "publishedTimestamp": 1766707200,
       "publishedFormatted": "26 déc. 2025",
-      "publishedRelative": "il y a 11 mois",
+      "publishedRelative": "il y a 12 mois",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇰🇷 Corée • ST-FR Natif",
       "availableLanguages": [
