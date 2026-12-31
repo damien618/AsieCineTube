@@ -2,13 +2,13 @@
   "status": "ok",
   "source": "github_pages_static",
   "sort": "publishDate_desc",
-  "total": 811,
+  "total": 813,
   "countryCounts": {
     "kr": 276,
-    "jp": 367,
-    "cn": 168
+    "jp": 368,
+    "cn": 169
   },
-  "updatedAt": "2026-12-30T03:03:13.725213+00:00",
+  "updatedAt": "2026-12-31T03:03:24.760808+00:00",
   "movies": [
     {
       "videoId": "e_d3GnEMypY",
@@ -32,7 +32,7 @@
       "publishDate": "2026-12-28",
       "publishedTimestamp": 1798416000,
       "publishedFormatted": "28 déc. 2026",
-      "publishedRelative": "il y a 2 jours",
+      "publishedRelative": "il y a 3 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -68,7 +68,7 @@
       "publishDate": "2026-12-28",
       "publishedTimestamp": 1798416000,
       "publishedFormatted": "28 déc. 2026",
-      "publishedRelative": "il y a 2 jours",
+      "publishedRelative": "il y a 3 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -104,7 +104,7 @@
       "publishDate": "2026-12-27",
       "publishedTimestamp": 1798329600,
       "publishedFormatted": "27 déc. 2026",
-      "publishedRelative": "il y a 3 jours",
+      "publishedRelative": "il y a 4 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -140,7 +140,7 @@
       "publishDate": "2026-12-26",
       "publishedTimestamp": 1798243200,
       "publishedFormatted": "26 déc. 2026",
-      "publishedRelative": "il y a 4 jours",
+      "publishedRelative": "il y a 5 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -176,7 +176,7 @@
       "publishDate": "2026-12-25",
       "publishedTimestamp": 1798156800,
       "publishedFormatted": "25 déc. 2026",
-      "publishedRelative": "il y a 5 jours",
+      "publishedRelative": "il y a 6 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -212,7 +212,7 @@
       "publishDate": "2026-12-25",
       "publishedTimestamp": 1798156800,
       "publishedFormatted": "25 déc. 2026",
-      "publishedRelative": "il y a 5 jours",
+      "publishedRelative": "il y a 6 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -248,7 +248,7 @@
       "publishDate": "2026-12-25",
       "publishedTimestamp": 1798156800,
       "publishedFormatted": "25 déc. 2026",
-      "publishedRelative": "il y a 5 jours",
+      "publishedRelative": "il y a 6 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -284,7 +284,7 @@
       "publishDate": "2026-12-25",
       "publishedTimestamp": 1798156800,
       "publishedFormatted": "25 déc. 2026",
-      "publishedRelative": "il y a 5 jours",
+      "publishedRelative": "il y a 6 jours",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -320,7 +320,7 @@
       "publishDate": "2026-12-24",
       "publishedTimestamp": 1798070400,
       "publishedFormatted": "24 déc. 2026",
-      "publishedRelative": "il y a 6 jours",
+      "publishedRelative": "il y a 1 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -1292,7 +1292,7 @@
       "publishDate": "2026-12-03",
       "publishedTimestamp": 1796256000,
       "publishedFormatted": "3 déc. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
       "availableLanguages": [
@@ -1328,7 +1328,7 @@
       "publishDate": "2026-12-03",
       "publishedTimestamp": 1796256000,
       "publishedFormatted": "3 déc. 2026",
-      "publishedRelative": "il y a 3 sem.",
+      "publishedRelative": "il y a 4 sem.",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇰🇷 Corée • KOFA (Trad. Auto YT)",
       "availableLanguages": [
@@ -1341,6 +1341,42 @@
       "description": "Pour ce huitième épisode du « KOFA Commentary Theater », nous avons sélectionné « Le Muet Samryong », réalisé par Shin Sang-ok ...",
       "youtubeUrl": "https://www.youtube.com/watch?v=ERY8FmeK8mI",
       "embedUrl": "https://www.youtube.com/embed/ERY8FmeK8mI?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
+      "videoId": "MysbwCGfrnI",
+      "title": "The Great Wall (2016) Matt Damon Pedro Pascal Willem Dafoe full film 4K",
+      "koreanTitle": "",
+      "country": "cn",
+      "countryLabel": "🇨🇳 Chine",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "Join Holmes",
+      "channelUrl": "https://www.youtube.com/@JoinHolmes",
+      "channelAvatar": "https://yt3.ggpht.com/QjTC9GyCgkP6YoSM03Fo6cyC38TeXTm6umZPlEx-iIzwObEq9tfwM_TMcMPXWW5r1Fy5KBugfg=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/MysbwCGfrnI/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/MysbwCGfrnI/maxresdefault.jpg",
+      "durationSeconds": 6181,
+      "durationFormatted": "1:43:01",
+      "viewCount": 29085,
+      "viewCountFormatted": "29 k vues",
+      "publishDate": "2026-12-01",
+      "publishedTimestamp": 1796083200,
+      "publishedFormatted": "1 déc. 2026",
+      "publishedRelative": "il y a 1 mois",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇨🇳 Chine • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "auteur",
+      "isAuteur": true,
+      "auteurLabel": "🎬 Zhang Yimou",
+      "description": "The Great Wall (simplified Chinese: 长城; traditional Chinese: 長城) is a 2016 monster film directed by  Zhang Yimou , with a ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MysbwCGfrnI",
+      "embedUrl": "https://www.youtube.com/embed/MysbwCGfrnI?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
       "videoId": "CZKQAGqhZsM",
@@ -2891,6 +2927,42 @@
       "embedUrl": "https://www.youtube.com/embed/RqugadqKQK4?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
     },
     {
+      "videoId": "RRPqR-KCLF4",
+      "title": "A Samurai Challenges the Crowd—Then an Unknown Girl Steps Up and Defeats Him!",
+      "koreanTitle": "",
+      "country": "jp",
+      "countryLabel": "🇯🇵 Japon",
+      "isPaid": false,
+      "paidProvider": "",
+      "paidLabel": "",
+      "channelName": "Go Movie",
+      "channelUrl": "https://www.youtube.com/@gomoviezone",
+      "channelAvatar": "https://yt3.ggpht.com/kSvTljOpJGJOxfzIiDlPX5IvaaKBwP7wNJzOeIBW-x_sqjLN-sREdTxdvJ8Fm4WqEabLHkosx-A=s68-c-k-c0x00ffffff-no-rj",
+      "channelVerified": false,
+      "thumbnail": "https://i.ytimg.com/vi/RRPqR-KCLF4/hqdefault.jpg",
+      "thumbnailMax": "https://i.ytimg.com/vi/RRPqR-KCLF4/maxresdefault.jpg",
+      "durationSeconds": 5107,
+      "durationFormatted": "1:25:07",
+      "viewCount": 6752122,
+      "viewCountFormatted": "6,8 M de vues",
+      "publishDate": "2026-11-01",
+      "publishedTimestamp": 1793491200,
+      "publishedFormatted": "1 nov. 2026",
+      "publishedRelative": "il y a 2 mois",
+      "subtitleType": "auto_fr",
+      "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
+      "availableLanguages": [
+        "en",
+        "fr (auto)"
+      ],
+      "category": "thriller",
+      "isAuteur": false,
+      "auteurLabel": null,
+      "description": "Subscribe for more Chinese television dramas 订阅频道:https://www.youtube.com/channel/UCzYT_Sv-FR1o-cQ8UbVz04w 獨家 ...",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RRPqR-KCLF4",
+      "embedUrl": "https://www.youtube.com/embed/RRPqR-KCLF4?autoplay=0&cc_load_policy=1&cc_lang_pref=fr&hl=fr&fs=1&rel=0"
+    },
+    {
       "videoId": "b_L26iQTGUs",
       "title": "Sword for Hire  (1952) | Classic Japanese Samurai Movie | Full Movie",
       "koreanTitle": "",
@@ -2912,7 +2984,7 @@
       "publishDate": "2026-11-01",
       "publishedTimestamp": 1793491200,
       "publishedFormatted": "1 nov. 2026",
-      "publishedRelative": "il y a 1 mois",
+      "publishedRelative": "il y a 2 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -2948,7 +3020,7 @@
       "publishDate": "2026-11-01",
       "publishedTimestamp": 1793491200,
       "publishedFormatted": "1 nov. 2026",
-      "publishedRelative": "il y a 1 mois",
+      "publishedRelative": "il y a 2 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -4025,7 +4097,7 @@
       "publishDate": "2026-10-02",
       "publishedTimestamp": 1790899200,
       "publishedFormatted": "2 oct. 2026",
-      "publishedRelative": "il y a 2 mois",
+      "publishedRelative": "il y a 3 mois",
       "subtitleType": "auto_fr",
       "subtitleLabel": "🇯🇵 Japon • ST-FR Auto",
       "availableLanguages": [
@@ -9172,7 +9244,7 @@
       "publishDate": "2025-12-31",
       "publishedTimestamp": 1767139200,
       "publishedFormatted": "31 déc. 2025",
-      "publishedRelative": "il y a 12 mois",
+      "publishedRelative": "il y a 1 an",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇰🇷 Corée • Payant (Sooner)",
       "availableLanguages": [
@@ -9207,7 +9279,7 @@
       "publishDate": "2025-12-31",
       "publishedTimestamp": 1767139200,
       "publishedFormatted": "31 déc. 2025",
-      "publishedRelative": "il y a 12 mois",
+      "publishedRelative": "il y a 1 an",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇨🇳 Chine • Payant (Sooner)",
       "availableLanguages": [
@@ -9242,7 +9314,7 @@
       "publishDate": "2025-12-31",
       "publishedTimestamp": 1767139200,
       "publishedFormatted": "31 déc. 2025",
-      "publishedRelative": "il y a 12 mois",
+      "publishedRelative": "il y a 1 an",
       "subtitleType": "native_fr",
       "subtitleLabel": "🇨🇳 Chine • Payant (Sooner)",
       "availableLanguages": [
